@@ -1,8 +1,8 @@
 # Hi, I'm Alian 👋
 
-I build backend-heavy, full-stack software and care about the boring parts that make it trustworthy: idempotency, retries, reconciliation, and tests that try to break things on purpose.
+Computer Science at Western University (graduating May 2028) and software developer intern at RBC, on Direct Investing.
 
-Right now I'm building on **Shopify's Next Gen Events**, and I'm looking for software engineering internships.
+I build backend-heavy, full-stack software and care about the parts that make it trustworthy: idempotency, retries, reconciliation, and tests that try to break things on purpose. I'm looking for software engineering internships for Summer 2027.
 
 ---
 
@@ -10,11 +10,11 @@ Right now I'm building on **Shopify's Next Gen Events**, and I'm looking for sof
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| 🧾 **[Receipts](https://github.com/Aliankhann/Receipts)** | A Shopify app that keeps a catalog change log built on Next Gen Events. It handles duplicate, out-of-order and missed deliveries, shows the evidence behind every row, and ships a failure suite that causes each problem on purpose (6/6 passing). | TypeScript · React Router · Prisma · App Bridge · Admin GraphQL |
-| 📒 **[Ledgerline](https://github.com/Aliankhann/ledgerline)** | An event-sourced double-entry ledger with a streaming Canadian adjusted-cost-base engine. Replays 60k events at ~396k events/s and reconciles with zero drift. | Kotlin · Ktor · Postgres · Redpanda · React |
-| 📬 **[Application Tracker](https://github.com/Aliankhann/ApplicationTrackerAI)** | Connects Gmail and tracks every internship application on a status board, with follow-up drafts and a daily digest. It never stores email bodies. | Python · FastAPI · Postgres · React · TypeScript |
-| 🛡️ **[DepGuard](https://github.com/Aliankhann/DepGuard)** | A multi-agent AI pipeline that checks whether a vulnerable dependency is actually exploitable in *your* code, not just whether a CVE exists. Built at Hack Canada. | Python · FastAPI · React · Auth0 · OSV.dev |
-| 🎲 **[MCP Trivia Server](https://github.com/Aliankhann/mcp-trivia-server)** | A containerized API that generates trivia questions on any topic with Google Gemini. | TypeScript · Express · Docker |
+| 📒 **[Ledgerline](https://github.com/Aliankhann/ledgerline)** | An event-sourced double-entry ledger with a streaming Canadian adjusted-cost-base engine, on synthetic data. Replayed 60k events at ~396k events/s in a local benchmark. | Kotlin · Ktor · Postgres · Redpanda · React |
+| 📬 **[Application Tracker](https://github.com/Aliankhann/ApplicationTrackerAI)** | Connects Gmail to track internship applications, with follow-up drafts and a daily digest. Never stores email bodies. Not deployed yet. | Python · FastAPI · Postgres · React · TypeScript |
+| 🧾 **[Receipts](https://github.com/Aliankhann/Receipts)** | In progress: a read-only Shopify catalog change log on Next Gen Events that handles duplicate, out-of-order and missed deliveries. Failure suite passes locally against a simulated Admin API; live store testing is next. | TypeScript · React Router · Prisma · Admin GraphQL |
+| 🛡️ **[DepGuard](https://github.com/Aliankhann/DepGuard)** | Multi-agent AI pipeline that assesses whether a vulnerable dependency is a real risk in your code. I led the team at Hack Canada 2026: top 10, won the Canadian Founders Track. | Python · FastAPI · React · Auth0 · OSV.dev |
+| 🎲 **[Trivia API](https://github.com/Aliankhann/mcp-trivia-server)** | A containerized API that generates trivia questions on any topic with Google Gemini. | TypeScript · Express · Docker |
 
 ---
 
